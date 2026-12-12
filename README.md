@@ -12,9 +12,11 @@ Listify is a MERN stack task management application with JWT authentication, tas
 1. Install dependencies:
    ```sh
    cd backend
+   npm i
    npm run seed
    npm start
    cd frontend
+   npm i
    npm run dev
    
    ```
