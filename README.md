@@ -11,8 +11,12 @@ Listify is a MERN stack task management application with JWT authentication, tas
 
 1. Install dependencies:
    ```sh
-   cd listify
-   npm run install:all
+   cd backend
+   npm run seed
+   npm start
+   cd frontend
+   npm run dev
+   
    ```
 2. Copy `backend/.env.example` to `backend/.env` and set `MONGODB_URI` and `JWT_SECRET`.
 3. Start MongoDB locally or use an existing MongoDB connection string.
