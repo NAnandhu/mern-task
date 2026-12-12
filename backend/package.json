@@ -2,7 +2,7 @@
   "name": "listify-backend",
   "version": "1.0.0",
   "type": "module",
-  "main": "utils/server.js",
+  "main": "index.js",
   "scripts": {
     "start": "node utils/server.js",
     "dev": "node --watch utils/server.js",
